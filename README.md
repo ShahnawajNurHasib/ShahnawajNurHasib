@@ -1,16 +1,31 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Shahnawaj Nur Hasib 👋</h1>
 
-<!--
-**ShahnawajNurHasib/ShahnawajNurHasib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  ICT student at <strong>KOI, Australia</strong><br>
+  Learning data communication, Java, Python and mathematics
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+I'm studying ICT at KOI in Australia and building a practical foundation in programming and computer networks. I use GitHub to document my progress and share the exercises and projects I complete.
+
+### What I'm learning
+
+| Area | Focus |
+| --- | --- |
+| Data Communication | How data moves through networks and how systems connect |
+| Java | Programming fundamentals and problem solving |
+| Python | Programming fundamentals and practical exercises |
+| Mathematics | Logical and quantitative thinking for ICT |
+
+### On this GitHub
+
+I'm at the beginning of my portfolio. As I complete my own work, I'll add clearly documented repositories for programming practice, data communication exercises and small projects.
+
+**Current focus:** learn the concepts, practise them, and explain what I built.
+
+---
+
+<p align="center"><sub>Learning by building, one step at a time.</sub></p>
